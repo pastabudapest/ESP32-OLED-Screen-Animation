@@ -6,6 +6,7 @@ component
 
 
 
+```cpp
 #include <Arduino.h>
 #include <Wire.h>
 #include <U8g2lib.h>
@@ -97,7 +98,7 @@ unsigned long lastFrameTime   = 0;
 // ===================== FUNCTION PROTOTYPES =====================
 void setEmotion(Emotion emo);
 void setEyeTargets(float lx, float ly, float lw, float lh,
-                  float rx, float ry, float rw, float rh);
+                   float rx, float ry, float rw, float rh);
 void setMouthTargets(float x, float y, float w, float h);
 void saccade();
 
