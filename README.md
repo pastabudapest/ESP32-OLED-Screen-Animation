@@ -4,7 +4,8 @@ component
 -ESP32DEVKIT V1
 -0.96 OLED I2C
 
-
+link on youtube
+https://youtube.com/shorts/AvLXsyVu78I?si=M_7NbHO88a8naREw
 
 ```cpp
 #include <Arduino.h>
